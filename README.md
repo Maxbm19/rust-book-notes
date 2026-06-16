@@ -1,12 +1,16 @@
-# Rust Book Notes
+# Rust Book
 
-Personal notes and a reading report to help understand and work through *The Rust Programming Language* ("the book").
+Code I write while working through *The Rust Programming Language* ("the book").
+
+## Getting started
+
+Install Rust via [rustup](https://rustup.rs/), then:
+
+```sh
+cargo run
+```
 
 ## Structure
 
-- `notes/` — chapter-by-chapter notes
-  - `chp1.md` — Chapter 1
-
-## Purpose
-
-A study companion that summarizes key concepts, captures takeaways, and tracks progress while reading the book.
+- `src/main.rs` — entry point
+- `Cargo.toml` — project manifest
